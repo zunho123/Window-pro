@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="main">
+      <UniqueIdentifier>{b5c55bea-d2f6-4762-b931-c64ee16536c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="pch">
+      <UniqueIdentifier>{3b4095d2-86e3-4c2b-b6b0-f5b9a3a0ec1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework">
+      <UniqueIdentifier>{46e9c545-0aab-44fa-afb2-f3fa6d5cbdb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib">
+      <UniqueIdentifier>{17e16d61-fedf-44b0-a7bf-792ba68b0c13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib\geometry">
+      <UniqueIdentifier>{13c696ad-0bb0-49c4-82a7-583b8e3973ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="manifest">
+      <UniqueIdentifier>{3312c639-e0c6-4866-967b-72e9501e9837}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{80dd3ba1-46f2-45ce-962c-b09395b6c003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc">
+      <UniqueIdentifier>{a65842b0-2b30-4191-a04f-9a92055bf7eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\config">
+      <UniqueIdentifier>{70344625-0214-4e00-bfad-fbbb0e640ecd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src">
+      <UniqueIdentifier>{096c6434-711f-4e51-9d04-e3ef06ea0429}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\event">
+      <UniqueIdentifier>{491c240a-2325-453e-b401-ade5780e6b67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\command">
+      <UniqueIdentifier>{ec7bb2a3-fd65-4f90-8044-c9578c260105}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\resource">
+      <UniqueIdentifier>{67694f07-305d-40c7-90dc-37219143d3ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\world">
+      <UniqueIdentifier>{98de65f0-3124-455d-bf09-1d0896374512}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\scene">
+      <UniqueIdentifier>{a32c5454-e858-4b5f-81d8-c8cc6139233f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\event">
+      <UniqueIdentifier>{b09cc00f-aee4-4890-96f0-072441a73c58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\scene">
+      <UniqueIdentifier>{d3f08941-ca98-4af6-a500-412d719b0faf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\base">
+      <UniqueIdentifier>{717653e2-aa4d-43e4-b610-df81aeb48626}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\resource">
+      <UniqueIdentifier>{cd19831e-f2c6-4aa6-a086-342467e35ce0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\base">
+      <UniqueIdentifier>{71714140-9958-4d99-8a5d-d47c27b40603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\debug">
+      <UniqueIdentifier>{073dcfa9-0fcd-433f-91ba-524b285fc11c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\world">
+      <UniqueIdentifier>{c90a7a03-0f1c-4641-9f23-240754d0e9b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\input">
+      <UniqueIdentifier>{9b089e84-3b0b-4106-be1a-26922bab62ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\file">
+      <UniqueIdentifier>{4ca6689c-12bb-4a0b-b80f-21c12e04e73f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{543a9a4e-a66b-4cdc-8ca9-e0c47a768a36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\debug">
+      <UniqueIdentifier>{889c64d9-e304-4ad6-b480-965e370a6ad3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\src\config">
+      <UniqueIdentifier>{5c7f55d6-996d-4888-b9c8-506946173ff1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\inc\scene\collection">
+      <UniqueIdentifier>{47c69e1a-2fb6-434c-9119-a3ed4cb45a13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>main</Filter>
+    </ClCompile>
+    <ClCompile Include="pch\pch.cpp">
+      <Filter>pch</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\Event\EventBus.cpp">
+      <Filter>framework\src\event</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\SceneMgr.cpp">
+      <Filter>framework\src\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\IO\FileMgr.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\Game.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Graphic\Graphic.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\IO\InputMgr.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\IO\MiniIO.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Resource\ResourceStorage.cpp">
+      <Filter>framework\src\resource</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\TimeMgr.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\WindowMgr.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Sound\Sound.cpp">
+      <Filter>framework\src\base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\SceneBase.cpp">
+      <Filter>framework\src\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Parse\Config\Table.cpp">
+      <Filter>framework\src\config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Parse\Config\EngineConfig.cpp">
+      <Filter>framework\src\config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\World\World.cpp">
+      <Filter>framework\src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene\World\ObjectRegistry.cpp" />
+    <ClCompile Include="src\Scene\Collection\GameScene.cpp" />
+    <ClCompile Include="src\Scene\Collection\TitleScene.cpp" />
+    <ClCompile Include="src\Scene\Collection\SelectScene.cpp" />
+    <ClCompile Include="src\Scene\Collection\TestScene.cpp" />
+    <ClCompile Include="src\Scene\Collection\ResultScene.cpp" />
+    <ClCompile Include="src\Scene\World\Camera2.cpp" />
+    <ClCompile Include="src\Object\Component\TransformComponent.cpp" />
+    <ClCompile Include="src\Object\Component\RenderComponent.cpp" />
+    <ClCompile Include="src\Object\Component\PlayerComponent.cpp" />
+    <ClCompile Include="src\Object\Component\EnemyComponent.cpp" />
+    <ClCompile Include="src\Object\Component\MouseComponent.cpp" />
+    <ClCompile Include="src\Object\Component\CollisionComponent.cpp" />
+    <ClCompile Include="src\Object\System\PlayerSystem.cpp" />
+    <ClCompile Include="src\Object\System\MouseSystem.cpp" />
+    <ClCompile Include="src\Object\System\RenderSystem.cpp" />
+    <ClCompile Include="src\Object\System\CollisionSystem.cpp" />
+    <ClCompile Include="src\Object\System\EnemyAISystem.cpp" />
+    <ClCompile Include="src\Object\System\PhysicsSystem.cpp" />
+    <ClCompile Include="src\Graphic\RenderCommand.cpp" />
+    <ClCompile Include="src\Graphic\API\GDIRenderCommand.cpp" />
+    <ClCompile Include="src\Graphic\RenderSpec.cpp" />
+    <ClCompile Include="src\Core\Event\EventDataImpl\World\ObjectEventData.cpp" />
+    <ClCompile Include="src\Object\Component\CameraComponent.cpp" />
+    <ClCompile Include="src\Object\System\CameraSystem.cpp" />
+    <ClCompile Include="src\Resource\ResourceTypes.cpp" />
+    <ClCompile Include="external\inc\Geometry\Rect2.cpp" />
+    <ClCompile Include="src\Parse\Loader\ResourceLoader.cpp" />
+    <ClCompile Include="src\Parse\Data\SceneData.cpp" />
+    <ClCompile Include="src\Utils\Parsers\ParserUtil.cpp" />
+    <ClCompile Include="src\Parse\Data\ResourceTable.cpp" />
+    <ClCompile Include="src\Object\Component\AnimationComponent.cpp" />
+    <ClCompile Include="src\Object\System\AnimationSystem.cpp" />
+    <ClCompile Include="src\Object\Component\LifeformComponent.cpp" />
+    <ClCompile Include="src\Object\Component\UIComponent.cpp" />
+    <ClCompile Include="src\Object\Physics\CollisionTypes.cpp" />
+    <ClCompile Include="src\Object\System\UISystem.cpp" />
+    <ClCompile Include="src\Object\Component\RigidBodyComponent.cpp" />
+    <ClCompile Include="src\Core\Event\EventDataImpl\World\WorldEventData.cpp" />
+    <ClCompile Include="src\Core\Event\EventDataImpl\World\CollisionEventData.cpp" />
+    <ClCompile Include="src\Object\Component\CollisionStateComponent.cpp" />
+    <ClCompile Include="src\Core\IO\InputSnapshot.cpp" />
+    <ClCompile Include="src\Object\Physics\CollisionPair.cpp" />
+    <ClCompile Include="src\Object\Physics\BoundingGeometry.cpp" />
+    <ClCompile Include="src\Object\Component\ProjectileComponent.cpp" />
+    <ClCompile Include="src\Object\Component\WeaponComponent.cpp" />
+    <ClCompile Include="src\Object\Component\SensorComponent.cpp" />
+    <ClCompile Include="src\Object\Component\WeaponRecoilComponent.cpp" />
+    <ClCompile Include="src\Object\Component\WeaponRuntimeComponent.cpp" />
+    <ClCompile Include="src\Parse\Loader\ResourceTableLoader.cpp" />
+    <ClCompile Include="src\Parse\Loader\DefineLoader.cpp" />
+    <ClCompile Include="src\Object\Data\BlueprintDefinition.cpp" />
+    <ClCompile Include="src\Object\Data\ObjectData.cpp" />
+    <ClCompile Include="src\Object\Data\ObjectBlueprintBuilder.cpp" />
+    <ClCompile Include="src\Object\Data\ObjectCreator.cpp" />
+    <ClCompile Include="src\Object\Data\ObjectBlueprint.cpp" />
+    <ClCompile Include="src\Object\Component\WeaponUpgradeComponent.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch\pch.h">
+      <Filter>pch</Filter>
+    </ClInclude>
+    <ClInclude Include="external\Geometry\Vector2.h">
+      <Filter>lib\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Utils\Types.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\Event\EventBus.h">
+      <Filter>framework\inc\event</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\Event\Event.h">
+      <Filter>framework\inc\event</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="include\Core\Event\EventID.h">
+      <Filter>framework\inc\event</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Resource\ResourceTypes.h">
+      <Filter>framework\inc\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="include\IEngineModule.h">
+      <Filter>framework\inc\event</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\IO\InputKeys.h">
+      <Filter>framework\inc\input</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Scene\SceneType.h">
+      <Filter>framework\inc\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\TimeMgr.h">
+      <Filter>framework\inc\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\WindowMgr.h">
+      <Filter>framework\inc\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Sound\Sound.h">
+      <Filter>framework\inc\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Graphic\Graphic.h">
+      <Filter>framework\inc\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\Game.h">
+      <Filter>framework\inc\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Debug\Logger.h">
+      <Filter>framework\inc\debug</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Resource\ResourceStorage.h">
+      <Filter>framework\inc\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Scene\SceneBase.h">
+      <Filter>framework\inc\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\IO\MiniIO.h">
+      <Filter>framework\inc\file</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\IO\FileMgr.h">
+      <Filter>framework\inc\file</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\IO\InputMgr.h">
+      <Filter>framework\inc\input</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Utils\Parsers\Parser.h">
+      <Filter>framework\inc\file</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Scene\SceneMgr.h">
+      <Filter>framework\inc\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Parse\Config\Table.h">
+      <Filter>framework\inc\config</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Parse\Config\EngineConfig.h">
+      <Filter>framework\inc\config</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Core\Event\EventData.h">
+      <Filter>framework\inc\event</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Scene\World\World.h">
+      <Filter>framework\inc\world</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Scene\World\ObjectRegistry.h" />
+    <ClInclude Include="include\Scene\Collection\GameScene.h" />
+    <ClInclude Include="include\Scene\Collection\TitleScene.h" />
+    <ClInclude Include="include\Scene\Collection\SelectScene.h" />
+    <ClInclude Include="include\Scene\Collection\TestScene.h" />
+    <ClInclude Include="include\Scene\Collection\ResultScene.h" />
+    <ClInclude Include="include\Scene\World\Camera2.h" />
+    <ClInclude Include="include\Object\Component\ComponentPool.h" />
+    <ClInclude Include="include\Object\Component\TransformComponent.h" />
+    <ClInclude Include="include\Object\Component\RenderComponent.h" />
+    <ClInclude Include="include\Object\Component\PlayerComponent.h" />
+    <ClInclude Include="include\Object\Component\EnemyComponent.h" />
+    <ClInclude Include="include\Object\Component\MouseComponent.h" />
+    <ClInclude Include="include\Object\Component\CollisionComponent.h" />
+    <ClInclude Include="include\Object\System\PlayerSystem.h" />
+    <ClInclude Include="include\Object\System\MouseSystem.h" />
+    <ClInclude Include="include\Object\System\RenderSystem.h" />
+    <ClInclude Include="include\Object\System\CollisionSystem.h" />
+    <ClInclude Include="include\Object\System\EnemyAISystem.h" />
+    <ClInclude Include="include\Object\System\PhysicsSystem.h" />
+    <ClInclude Include="include\Object\Component\Base\ComponentBase.h" />
+    <ClInclude Include="include\Object\Component\Components.h" />
+    <ClInclude Include="include\Parse\Config\SceneConfig.h" />
+    <ClInclude Include="include\Utils\Helper.h" />
+    <ClInclude Include="include\Graphic\RenderCommand.h" />
+    <ClInclude Include="include\Graphic\Color.h" />
+    <ClInclude Include="include\Graphic\API\GDIRenderCommand.h" />
+    <ClInclude Include="include\Graphic\RenderSpec.h" />
+    <ClInclude Include="include\Utils\Handle.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\FileEventData.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\WindowEventData.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\EventDataBase.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\EventDataType.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\World\WorldEventData.h" />
+    <ClInclude Include="include\Object\Component\CameraComponent.h" />
+    <ClInclude Include="include\Object\System\CameraSystem.h" />
+    <ClInclude Include="external\Geometry\AABB.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\ResourceEventData.h" />
+    <ClInclude Include="external\inc\Geometry\Rect2.h" />
+    <ClInclude Include="external\inc\Geometry\Vector2.h" />
+    <ClInclude Include="include\Parse\Loader\ResourceLoader.h" />
+    <ClInclude Include="include\Parse\Data\SceneData.h" />
+    <ClInclude Include="include\Utils\Parsers\ParserUtil.h" />
+    <ClInclude Include="include\Utils\Parsers\SceneParser.h" />
+    <ClInclude Include="include\Utils\Parsers\ConfigParser.h" />
+    <ClInclude Include="include\Utils\Parsers\ResourceTableParser.h" />
+    <ClInclude Include="include\Parse\Data\ResourceTable.h" />
+    <ClInclude Include="include\Utils\Parsers\AnimationParser.h" />
+    <ClInclude Include="include\Graphic\BitmapRenderPolicy.h" />
+    <ClInclude Include="include\Object\Component\AnimationComponent.h" />
+    <ClInclude Include="include\Object\System\AnimationSystem.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\SceneEventData.h" />
+    <ClInclude Include="include\Object\Component\LifeformComponent.h" />
+    <ClInclude Include="include\Object\Component\UIComponent.h" />
+    <ClInclude Include="include\Object\Physics\CollisionTypes.h" />
+    <ClInclude Include="include\Object\System\UISystem.h" />
+    <ClInclude Include="include\Object\Component\Base\ComponentTraits.h" />
+    <ClInclude Include="include\Object\Component\RigidBodyComponent.h" />
+    <ClInclude Include="include\Object\Physics\BodyTypes.h" />
+    <ClInclude Include="include\Object\System\Base\SystemBase.h" />
+    <ClInclude Include="include\Object\System\Systems.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\World\CollisionEventData.h" />
+    <ClInclude Include="include\Object\Component\CollisionStateComponent.h" />
+    <ClInclude Include="include\Core\IO\InputSnapshot.h" />
+    <ClInclude Include="include\Object\Physics\CollisionPair.h" />
+    <ClInclude Include="include\Object\Physics\BoundingGeometry.h" />
+    <ClInclude Include="include\Object\Component\ProjectileComponent.h" />
+    <ClInclude Include="include\Object\Component\WeaponComponent.h" />
+    <ClInclude Include="include\Object\Component\SensorComponent.h" />
+    <ClInclude Include="include\Object\State\PlayerState.h" />
+    <ClInclude Include="include\Object\Items\WeaponType.h" />
+    <ClInclude Include="include\Object\Component\WeaponRecoilComponent.h" />
+    <ClInclude Include="include\Object\Component\WeaponRuntimeComponent.h" />
+    <ClInclude Include="include\Utils\Parsers\ManifestParser.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\LoadEventData.h" />
+    <ClInclude Include="include\Parse\Loader\ResourceTableLoader.h" />
+    <ClInclude Include="include\Parse\Loader\DefineLoader.h" />
+    <ClInclude Include="include\Core\Load\LoadTypes.h" />
+    <ClInclude Include="include\Utils\Parsers\DefineParser.h" />
+    <ClInclude Include="include\Parse\Data\ObjectDefinition.h" />
+    <ClInclude Include="include\Object\Data\BlueprintDefinition.h" />
+    <ClInclude Include="external\inc\fmod\fmod.h" />
+    <ClInclude Include="external\inc\fmod\fmod.hpp" />
+    <ClInclude Include="external\inc\fmod\fmod_codec.h" />
+    <ClInclude Include="external\inc\fmod\fmod_common.h" />
+    <ClInclude Include="external\inc\fmod\fmod_dsp.h" />
+    <ClInclude Include="external\inc\fmod\fmod_dsp_effects.h" />
+    <ClInclude Include="external\inc\fmod\fmod_errors.h" />
+    <ClInclude Include="external\inc\fmod\fmod_output.h" />
+    <ClInclude Include="include\Object\Data\ObjectData.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\World\ObjectEventData.h" />
+    <ClInclude Include="include\Object\Data\ObjectBlueprintBuilder.h" />
+    <ClInclude Include="include\Object\Data\ObjectCreator.h" />
+    <ClInclude Include="include\Object\Data\ObjectBlueprint.h" />
+    <ClInclude Include="include\Object\Component\WeaponUpgradeComponent.h" />
+    <ClInclude Include="include\Object\Component\ComponentPools.h" />
+    <ClInclude Include="include\Core\Event\EventDataImpl\SoundEventData.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="manifest\DPIAwareness.manifest">
+      <Filter>manifest</Filter>
+    </Manifest>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ShootingSurvival.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Data\Config.txt">
+      <Filter>Data</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="external\inc\fmod\fmod.cs" />
+    <None Include="external\inc\fmod\fmod_dsp.cs" />
+    <None Include="external\inc\fmod\fmod_errors.cs" />
+    <None Include="external\lib\fmod\x64\fmod.dll" />
+    <None Include="external\lib\fmod\x64\fmodL.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="external\lib\fmod\x64\fmod_vc.lib" />
+    <Library Include="external\lib\fmod\x64\fmodL_vc.lib" />
+  </ItemGroup>
+</Project>
